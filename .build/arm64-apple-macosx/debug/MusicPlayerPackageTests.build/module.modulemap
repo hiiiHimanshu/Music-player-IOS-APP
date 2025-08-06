@@ -1,0 +1,4 @@
+module MusicPlayerPackageTests {
+    header "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/MusicPlayerPackageTests-Swift.h"
+    requires objc
+}

@@ -1,0 +1,1217 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.xctest/Contents/MacOS/MusicPlayerPackageTests",
+      "packagePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER",
+      "productName" : "MusicPlayerPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.MusicPlayer-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/sources",
+      "importPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/AudioDBModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/PlayerStatus.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Playlist.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Song.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/MusicPlayer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/AudioDBService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/LocalMusicPlayer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSearchService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSourceProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/PlaybackManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/SpotifyPlayerMock.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Utilities/TimeFormatter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlayerViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlaylistViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicPlayerApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicSearchView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlayerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlaylistView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MusicPlayer",
+      "moduleOutputPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayer.swiftmodule",
+      "objects" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView.swift.o",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx11.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer-Swift.h",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "media_player"
+      ],
+      "outputFileMapPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayer.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/AudioDBModels.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/PlayerStatus.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Playlist.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Song.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/MusicPlayer.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/AudioDBService.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/LocalMusicPlayer.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSearchService.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSourceProtocol.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/PlaybackManager.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/SpotifyPlayerMock.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Utilities/TimeFormatter.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlayerViewModel.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlaylistViewModel.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicPlayerApp.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicSearchView.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlayerView.swift",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlaylistView.swift"
+      ],
+      "tempsPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MusicPlayerExample-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/sources",
+      "importPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayerExample/MusicPlayerExampleApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayer.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "MusicPlayerExample",
+      "moduleOutputPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayerExample.swiftmodule",
+      "objects" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/MusicPlayerExampleApp.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx11.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "MusicPlayerExample_main",
+        "-parse-as-library",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "media_player"
+      ],
+      "outputFileMapPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/MusicPlayerExampleApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayerExample.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayerExample/MusicPlayerExampleApp.swift"
+      ],
+      "tempsPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MusicPlayerPackageTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/sources",
+      "importPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayerTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MusicPlayerPackageTests",
+      "moduleOutputPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayerPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx11.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/MusicPlayerPackageTests-Swift.h",
+        "-color-diagnostics",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "media_player"
+      ],
+      "outputFileMapPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayerPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MusicPlayerTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/sources",
+      "importPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Tests/MusicPlayerTests/MusicPlayerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayer.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MusicPlayerTests",
+      "moduleOutputPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayerTests.swiftmodule",
+      "objects" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/MusicPlayerTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "media_player"
+      ],
+      "outputFileMapPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/MusicPlayerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules/MusicPlayerTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/himanshugupta/Desktop/mEDIA PLAYER/Tests/MusicPlayerTests/MusicPlayerTests.swift"
+      ],
+      "tempsPath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "MusicPlayer" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MusicPlayer",
+      "-package-name",
+      "media_player",
+      "-incremental",
+      "-c",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/AudioDBModels.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/PlayerStatus.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Playlist.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Song.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/MusicPlayer.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/AudioDBService.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/LocalMusicPlayer.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSearchService.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSourceProtocol.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/PlaybackManager.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/SpotifyPlayerMock.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Utilities/TimeFormatter.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlayerViewModel.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlaylistViewModel.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicPlayerApp.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicSearchView.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlayerView.swift",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlaylistView.swift",
+      "-I",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx11.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer-Swift.h",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "media_player",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MusicPlayerExample" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MusicPlayerExample",
+      "-package-name",
+      "media_player",
+      "-incremental",
+      "-c",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayerExample/MusicPlayerExampleApp.swift",
+      "-I",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx11.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "MusicPlayerExample_main",
+      "-parse-as-library",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "media_player",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MusicPlayerPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MusicPlayerPackageTests",
+      "-package-name",
+      "media_player",
+      "-incremental",
+      "-c",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx11.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/MusicPlayerPackageTests-Swift.h",
+      "-color-diagnostics",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "media_player",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MusicPlayerTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MusicPlayerTests",
+      "-package-name",
+      "media_player",
+      "-incremental",
+      "-c",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/Tests/MusicPlayerTests/MusicPlayerTests.swift",
+      "-I",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "media_player",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "MusicPlayer" : [
+
+    ],
+    "MusicPlayerExample" : [
+      "MusicPlayer"
+    ],
+    "MusicPlayerPackageTests" : [
+      "MusicPlayerTests",
+      "MusicPlayer"
+    ],
+    "MusicPlayerTests" : [
+      "MusicPlayer"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/AudioDBModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/PlayerStatus.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Playlist.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Song.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/MusicPlayer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/AudioDBService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/LocalMusicPlayer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSearchService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSourceProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/PlaybackManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/SpotifyPlayerMock.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Utilities/TimeFormatter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlayerViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlaylistViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicPlayerApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicSearchView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlayerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlaylistView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/sources"
+    },
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample-entitlement.plist"
+    },
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayerExample/MusicPlayerExampleApp.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/sources"
+    },
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.build/MusicPlayerExampleApp.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerExample.product/Objects.LinkFileList"
+    },
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/sources"
+    },
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/MusicPlayerTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/Tests/MusicPlayerTests/MusicPlayerTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerTests.build/sources"
+    },
+    "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

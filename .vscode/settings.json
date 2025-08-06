@@ -1,0 +1,21 @@
+{
+    "editor.quickSuggestions": {
+        "comments": "off",
+        "strings": "off",
+        "other": "off"
+    },
+    "swift.path": "/usr/bin/swift",
+    "swift.path.shell": "/usr/bin/swift",
+    "swift.path.swift-driver": "/usr/bin/swift",
+    "swift.sourcekit-lsp.serverPath": "/usr/bin/sourcekit-lsp",
+    "files.watcherExclude": {
+        "**/.build/**": true,
+        "**/build/**": true,
+        "**/.git/**": true,
+        "**/node_modules/**": true
+    },
+    "swift.sourcekit-lsp.serverArguments": [
+        "--log-level", "error"
+    ],
+    "swift.autoGenerateInterface": false
+}

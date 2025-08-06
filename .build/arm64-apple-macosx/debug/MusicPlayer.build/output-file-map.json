@@ -1,0 +1,113 @@
+{
+  "": {
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/master.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/AudioDBModels.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBModels.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/PlayerStatus.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerStatus.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Playlist.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Playlist.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Models/Song.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/Song.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/MusicPlayer.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayer.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/AudioDBService.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/AudioDBService.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/LocalMusicPlayer.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/LocalMusicPlayer.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSearchService.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchService.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/MusicSourceProtocol.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSourceProtocol.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/PlaybackManager.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaybackManager.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Services/SpotifyPlayerMock.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/SpotifyPlayerMock.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Utilities/TimeFormatter.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/TimeFormatter.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlayerViewModel.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerViewModel.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/ViewModels/PlaylistViewModel.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistViewModel.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicPlayerApp.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicPlayerApp.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/MusicSearchView.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/MusicSearchView.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlayerView.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlayerView.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/Sources/MusicPlayer/Views/PlaylistView.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayer.build/PlaylistView.swiftdeps"
+  }
+}

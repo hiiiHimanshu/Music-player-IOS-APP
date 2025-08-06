@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/master.swiftdeps"
+  },
+  "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/runner.d",
+    "object": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/himanshugupta/Desktop/mEDIA PLAYER/.build/arm64-apple-macosx/debug/MusicPlayerPackageTests.build/runner.swiftdeps"
+  }
+}
